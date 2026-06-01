@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+# 生成的数据与图表（按需保留）
+# data/*.csv
+# output/*.png

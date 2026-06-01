@@ -1,0 +1,30 @@
+{
+  "all_n": 241,
+  "all_pearson_r": -0.0479,
+  "all_pearson_p": 0.4589,
+  "all_spearman_r": -0.0143,
+  "all_spearman_p": 0.8257,
+  "active_n": 179,
+  "active_pearson_r": -0.0838,
+  "active_pearson_p": 0.2645,
+  "active_spearman_r": -0.0818,
+  "active_spearman_p": 0.2761,
+  "rolling_ic_mean": -0.0058,
+  "rolling_ic_std": 0.2458,
+  "ic_ir": -0.0236,
+  "group_return": {
+    "G1": -0.0812,
+    "G2": 0.0891,
+    "G3": 0.4021,
+    "G4": -0.213,
+    "G5": -0.1
+  },
+  "n_total_days": 242,
+  "n_active_days": 180,
+  "figs": {
+    "factor_vs_price": "C:\\Users\\12822\\research_supply_demand_factor\\output\\fig1_factor_vs_price.png",
+    "scatter": "C:\\Users\\12822\\research_supply_demand_factor\\output\\fig2_scatter.png",
+    "group": "C:\\Users\\12822\\research_supply_demand_factor\\output\\fig3_group_return.png",
+    "cum_return": "C:\\Users\\12822\\research_supply_demand_factor\\output\\fig4_cum_return.png"
+  }
+}

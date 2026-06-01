@@ -1,0 +1,13 @@
+# 研报供需因子挖掘 - 依赖
+# 安装：pip install -r requirements.txt
+
+akshare>=1.13.0          # 研报列表 + 行情数据下载
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+scipy>=1.9.0             # 相关性检验
+requests>=2.28.0
+tqdm>=4.64.0
+# 以下为可选：使用大模型 API 打分时需要
+openai>=1.0.0            # 兼容 OpenAI / DeepSeek / 通义千问等 OpenAI 协议接口
+pdfplumber>=0.10.0       # 可选：解析研报 PDF 全文
